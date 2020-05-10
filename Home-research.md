@@ -17,8 +17,7 @@ This is the most recent data that get updated daily by John Hopkins Univerity.
 
 We really enjoy this Tracker as it is very ascetically pleasing with the blue and black background making you focus ur attention on the map, the Total Confirmed, the Confirmed Cases by Country/Region/Sovereignty, and the graph because of its red font. It makes it very easy to see and most importantly it makes it very easy to read the information. It is a clear and concise track with many added benefits to it such as COV-19 basics and videos. This is made by the people of the John Hopkins medical department making it a credible source. You can zoom in to ur address or area and see how many people there are. This Tracker is also a great research point as it tells you everything you need to know like what is the corona, the country with the most cases, total deaths, total recovered. This is accessible with the public on google so it makes it easier to find. 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.cbc.ca%2Fnews%2Fcanada%2Fcoronavirus-date-information-sharing-1.5500709&psig=AOvVaw1XpCyQVN8nW78A905BqymL&ust=1589211609640000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPDXst_QqekCFQAAAAAdAAAAABAD)
-
+![](https://i.cbc.ca/1.5500800.1584477334!/fileImage/httpImage/image.jpg_gen/derivatives/16x9_780/johns-hopkins-csse-coronavirus-dashboard.jpg)
 
 
 
