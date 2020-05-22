@@ -1,4 +1,6 @@
-# IMPORTANT MESSAGE PLEASE READ BEFORE LOOKING AT THE REST OF THE WIKI
+# IMPORTANT MESSAGE 
+
+## PLEASE READ BEFORE LOOKING AT THE REST OF THE WIKI
 
 Noah and I did equal work even if it didn't show up on the notifications. He did his part and I as a partner feel as if it would be unjust if he didn't get the same mark as me if not a better one. 
 
