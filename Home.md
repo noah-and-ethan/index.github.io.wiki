@@ -2,22 +2,12 @@ Welcome to our Github page, a user-friendly wiki page that will give the reader 
 
 
 ### Intro
-
+This unit we were assigned to make a COVID-19 dashboard
 
 
 
 
 ### About us
-Noah Ho and I (Ethan Urbanky) are amateur coders and our client (Mr.Hoel) told us to make a COVID-19 dashboard so that's what we created
+Noah Ho and I (Ethan Urbanky) are amateur coders and our client (Mr.Hoel) told us to make a COVID-19 dashboard.
 
 
-
-
-
-
-### Time saver
-Python side
-
-
-
-### links
