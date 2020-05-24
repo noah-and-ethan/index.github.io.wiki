@@ -6,8 +6,9 @@ Welcome to our Github page, a user-friendly wiki page that will give the reader 
 
 
 
-### About us
 
+### About us
+Noah Ho and I (Ethan Urbanky) are amateur coders and our client (Mr.Hoel) told us to make a COVID-19 dashboard so that's what we created
 
 
 
@@ -15,7 +16,7 @@ Welcome to our Github page, a user-friendly wiki page that will give the reader 
 
 
 ### Time saver
- 
+Python side
 
 
 
